@@ -1,0 +1,6 @@
+{
+  "name": "DisasterIQ AI",
+  "description": "Intelligent Disaster Management and Emergency Response Platform with AI damage assessment, incident tracking, resource coordination, interactive mapping, and reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
